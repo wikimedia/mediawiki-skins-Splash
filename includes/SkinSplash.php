@@ -4,6 +4,7 @@
  *
  * @ingroup Skins
  */
+use MediaWiki\Output\OutputPage;
 use MediaWiki\ResourceLoader\ResourceLoader;
 
 class SkinSplash extends SkinTemplate {
